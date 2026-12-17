@@ -1,0 +1,220 @@
+.add-property-page {
+  width: min(100% - 36px, 1080px);
+  min-height: 72vh;
+  margin: 0 auto;
+  padding: 62px 0 80px;
+}
+
+.add-property-heading {
+  max-width: 650px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.add-property-eyebrow {
+  margin: 0 0 9px;
+  color: #dc5870;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.add-property-heading h1 {
+  margin: 0;
+  color: #202a35;
+  font-size: clamp(32px, 5vw, 46px);
+  letter-spacing: -0.045em;
+}
+
+.add-property-heading > p:last-child {
+  margin: 12px 0 0;
+  color: #6d7781;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.add-property-card {
+  max-width: 680px;
+  margin: 0 auto;
+  border: 1px solid #e8e9eb;
+  border-radius: 22px;
+  padding: clamp(22px, 5vw, 38px);
+  background: #fff;
+  box-shadow: 0 14px 42px rgba(28, 39, 51, 0.08);
+}
+
+.add-property-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.add-property-step {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: none;
+  place-items: center;
+  border-radius: 14px;
+  color: #bd3f59;
+  background: #fff0f2;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.add-property-card-heading h2 {
+  margin: 0;
+  color: #202a35;
+  font-size: 20px;
+  letter-spacing: -0.025em;
+}
+
+.add-property-card-heading p {
+  margin: 4px 0 0;
+  color: #78818b;
+  font-size: 13px;
+}
+
+.add-property-form {
+  display: grid;
+  gap: 18px;
+}
+
+.add-property-form label {
+  display: grid;
+  gap: 8px;
+}
+
+.add-property-form label > span {
+  color: #39444f;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.add-property-form input {
+  width: 100%;
+  min-height: 50px;
+  border: 1px solid #dfe1e4;
+  border-radius: 12px;
+  padding: 0 15px;
+  color: #202a35;
+  background: #fff;
+  font: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.add-property-form input::placeholder {
+  color: #98a0a8;
+}
+
+.add-property-form input:focus {
+  border-color: #dc5870;
+  box-shadow: 0 0 0 3px rgba(220, 88, 112, 0.12);
+}
+
+.add-property-price {
+  position: relative;
+}
+
+.add-property-price > span {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  color: #626c76;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.add-property-price input {
+  padding-left: 34px;
+}
+
+.add-property-error {
+  margin: 0;
+  border-radius: 11px;
+  padding: 12px 14px;
+  color: #a52a40;
+  background: #fff0f2;
+  font-size: 13px;
+}
+
+.add-property-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.add-property-cancel,
+.add-property-actions button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  padding: 0 18px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.add-property-cancel {
+  border: 1px solid #e3e5e7;
+  color: #59636e;
+  background: #fff;
+}
+
+.add-property-actions button {
+  border: 0;
+  color: #fff;
+  background: #dc5870;
+  box-shadow: 0 5px 14px rgba(220, 88, 112, 0.2);
+  transition: background 150ms ease, transform 150ms ease;
+}
+
+.add-property-actions button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: #c9445e;
+}
+
+.add-property-actions button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.add-property-page a:focus-visible,
+.add-property-page button:focus-visible {
+  outline: 3px solid rgba(220, 88, 112, 0.3);
+  outline-offset: 3px;
+}
+
+@media (max-width: 520px) {
+  .add-property-page {
+    width: min(100% - 26px, 1080px);
+    padding-top: 38px;
+  }
+
+  .add-property-card {
+    border-radius: 18px;
+  }
+
+  .add-property-actions {
+    align-items: stretch;
+    flex-direction: column-reverse;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .add-property-form input,
+  .add-property-actions button {
+    transition: none;
+  }
+}
